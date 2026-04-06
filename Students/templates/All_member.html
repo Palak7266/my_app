@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>Members</h1>
+
+        <table border="1">
+            <tr>
+                <th>UniRollno</th>
+                <th>first name</th>
+                <th>last name</th>
+                <th>email</th>
+                
+            </tr>
+
+            {% for i in members %}
+            <tr>
+                <td>{{i.unrollno}}</td>
+                <td>{{i.firstname}}</td>
+                <td>{{i.lastname}}</td>
+                <td>{{i.email}}</td>
+            </tr>
+            {% endfor %}
+            <tr>
+                <td colspan="4">No data found</td>
+            </tr>
+            {% endfor %}
+        </table>
+    </body>
+</html>
